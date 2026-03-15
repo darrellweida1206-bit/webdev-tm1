@@ -1,0 +1,20 @@
+/* margin ini bisa dengan margin: 25px 0 0 0 */
+body {background: #dfd5e3; font-family: arial; margin-top: 25px;}
+    header {width:900px; background: #f5f6fa ; color:rgb(94, 4, 149); padding: 20px; margin:auto; text-align: center;}
+    menu {width: 900px; background: #9c88ff ; padding: 20px; margin: auto; text-align: center;}
+    menu a{color: white; text-decoration: none; margin: 0 27px 0 0}
+    menu a:hover{color: black; text-decoration: underline;}
+
+    article {width: 900px; background: white; padding: 20px; margin: auto; text-align: justify;}
+    article img {width: 280px; height: auto; float: left ; margin: 0 20px 15px 0}
+    
+    article h1 {color: rgb(91, 2, 174); text-align: center;}
+    article h5 {width: 700px; font-family: arial; background:  #ffdd59; padding: 20px; margin: auto; text-align: center;}
+        
+    h6 {width: 900px; color: white; background: rgb(144, 67, 227); padding: 20px; text-align: center; margin: auto; font-size: 15px; }
+    .logo {width: 600px; height: auto; margin: auto; padding: 20px; display: block; }
+
+    footer {width: 900px; background: #9c88ff; padding: 20px; margin: auto}
+    footer p{color: white; margin: 0 20px 0 0; text-align: center; }
+
+
